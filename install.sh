@@ -83,7 +83,7 @@ if ! command -v uv &> /dev/null && [ ! -f ~/.cargo/bin/uv ]; then
         
         read -p "Do you want to create a global Python environment with uv? [Y/n]: " env_opt
         if [[ "$env_opt" =~ ^[Yy]?$ ]]; then
-            ~/.cargo/bin/uv venv ~/.venv-global
+            ~/.local/bin/uv venv ~/.venv-global
             echo "${GREEN}Created global env at ~/.venv-global${NORMAL}"
             echo "You can activate it anytime with: source ~/.venv-global/bin/activate"
         fi
